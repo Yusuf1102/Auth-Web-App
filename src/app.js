@@ -1,6 +1,10 @@
-const express = require("express")
+import express from "express";
+import morgan  from 'morgan';
 
 const app = express();
 
+app.use(express.json());
+app.use(morgan("dev"))
 
-module.exports = app
+
+export default app;
